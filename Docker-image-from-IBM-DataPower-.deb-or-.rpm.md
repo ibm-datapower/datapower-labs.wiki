@@ -56,7 +56,8 @@ This method is one approach to install the DataPower® Gateway in a Docker image
 * Follow the general guidelines and host environment preparation as described in the section entitled DataPower Gateway in the Docker environment.
 * Create a directory for this work such as ~/datapower-docker/
 * Place the Debian or RPM package files and a Dockerfile in the directory you created.
-* Change the Debian or RPM package file names, or edit the Dockerfile to ensure that the entry matches the package file names.
+* Change the Debian or RPM package file names, or edit the Dockerfile to ensure that the entry matches the package file names.  
+
 **About this task**
 Use a Dockerfile to build a DataPower Gateway Docker image from the Debian or RPM package that you obtain from PPA. You can then create the DataPower Gateway Docker container instances from the Docker image. When you intend to use a file-based block device for RAID, set the DataPowerRaidDevice directive in the opt/ibm/datapower/datapower.conf file.
 
