@@ -83,7 +83,7 @@ Installs the DataPower Gateway.
           /opt/ibm/datapower/datapower-external.cfg \  
 Enables the DataPower web management service.
 
-    14  && rm /tmp/ibm-datapower-common.deb /tmp/ibm-datapower-image.deb \  
+    && rm /tmp/ibm-datapower-common.deb /tmp/ibm-datapower-image.deb \  
 Removes temporary files.
 
     && /opt/ibm/datapower/datapower-docker-build.sh \  
