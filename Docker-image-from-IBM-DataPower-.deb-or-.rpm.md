@@ -16,7 +16,7 @@ More information regarding the `datapower.conf file` is available in this wiki [
 ### Prerequisites
 * The operating system is running Docker engine 1.8, or 1.9.
 * The `schroot` package must be installed.  
-    - In RHEL, it is available from Fedora EPEL.
+    - In RHEL, it is available from [Fedora EPEL](https://fedoraproject.org/wiki/EPEL).
     - In Ubuntu, it is available in the main repository.  
 * At least two free loop devices are required, with one additional loop device if RAID storage is used.
 * 5 GB of free storage must be available for the initial DataPower® Gateway Docker image.  
