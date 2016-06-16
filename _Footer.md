@@ -1,1 +1,1 @@
-(C) Copyright IBM Corp. All Rights reserved. More Information is at the [IBM DataPower Gateway Knowledge Center](http://www.ibm.com/support/knowledgecenter/SS9H2Y)
+(C) Copyright IBM Corp. All Rights reserved. [IBM DataPower Gateway Knowledge Center](http://www.ibm.com/support/knowledgecenter/SS9H2Y)
