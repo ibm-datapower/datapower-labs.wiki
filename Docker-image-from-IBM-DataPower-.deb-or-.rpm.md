@@ -13,7 +13,7 @@ The Datapower Gateway enables external access to the `local:` directory (used fo
 External access is configured by adjusting entries in the Dockerfile, or directly editing the `/opt/ibm/datapower/datapower.conf` file.  
 More information regarding the `datapower.conf file` is available in this wiki [**here**](https://github.com/ibm-datapower/datapower-labs/wiki/The-Dockerfile), and at the [IBM DataPower Gateway Knowledge Center](http://www.ibm.com/support/knowledgecenter/SS9H2Y_7.5.0/com.ibm.dp.doc/virtual_considerations.html).
 
-### Prequisites
+### Prerequisites
 * The operating system is running Docker engine 1.8, or 1.9.
 * The `schroot` package must be installed.  
     - In RHEL, it is available from Fedora EPEL.
