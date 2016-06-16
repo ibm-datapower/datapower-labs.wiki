@@ -13,15 +13,15 @@ maintaining DataPower® Gateway file systems.
  
 External access to the `local:` directory (used for configuration artifacts such as stylesheet and DataPower® Gateway files) and `config:` directory (for configuration files) enables:
 * You can use any DataPower management interface to save changes externally.
-* You can enforce version control on file changes that are reflected in the DataPower® Gateway.
+* You can enforce version control on file changes that are reflected in the DataPower® Gateway.  
 External access is configured in the `/opt/ibm/datapower/datapower.conf` file or by adjusting entries in the Dockerfile.
-More information regarding the `datapower.conf file` is available in this wiki [here](https://github.com/ibm-datapower/datapower-labs/wiki/The-Dockerfile), and at the [IBM Knowledge Center](http://www.ibm.com/support/knowledgecenter/SS9H2Y_7.5.0/com.ibm.dp.doc/virtual_considerations.html).
+More information regarding the `datapower.conf file` is available in this wiki [**here**](https://github.com/ibm-datapower/datapower-labs/wiki/The-Dockerfile), and at the [IBM Knowledge Center](http://www.ibm.com/support/knowledgecenter/SS9H2Y_7.5.0/com.ibm.dp.doc/virtual_considerations.html).
 
 ### Prequisites
 * The operating system is running Docker engine 1.8, or 1.9.
-* The `schroot` package must be installed. 
->- In RHEL, it is available from Fedora EPEL.
->- In Ubuntu, it is available in the main repository.
+* The `schroot` package must be installed.  
+    - In RHEL, it is available from Fedora EPEL.
+    - In Ubuntu, it is available in the main repository.  
 * At least two free loop devices are required, with one additional loop device if RAID storage is used.
 * 5 GB of free storage must be available for the initial DataPower® Gateway Docker image.  
 >Note: Overall, 100 GB of available storage is sufficient for development until you determine how to organize DataPower® Gateway images for distribution to a wider audience.
