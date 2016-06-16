@@ -93,11 +93,11 @@ Completes the installation. This required command takes several minutes to compl
     && mkdir -p /datapower/config /datapower/local \  
     && echo "DataPowerConfigDir=/datapower/config" >> /opt/ibm/datapower/datapower.conf \
     && echo "DataPowerLocalDir=/datapower/local" >> /opt/ibm/datapower/datapower.conf \  
-Configures optional directory mappings for external access to the DataPower Gateway file system.
+Configures optional directory mappings for external access to the DataPower Gateway file system.  
 
     && echo "DataPowerCPUcount=4" >> /opt/ibm/datapower/datapower.conf \
     && echo "DataPowerMemoryLimit=8192" >> /opt/ibm/datapower/datapower.conf  
-Adds resource configuration to the /opt/ibm/datapower/datapower.conf file.
+Adds resource configuration to the /opt/ibm/datapower/datapower.conf file.  
 
     EXPOSE 9090  
 Advertises the DataPower web management port.
