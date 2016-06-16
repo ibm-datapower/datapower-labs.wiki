@@ -37,9 +37,10 @@ DataPower® Gateway stops gracefully and brings the container to a status of
 `Exited`. If you use `docker stop` without an adequate timeout, Docker cannot
 remove the container or loop devices, which must be recovered manually or with a
 reboot of the host system. Use the `-t` option to provide the DataPower® Gateway
-time to release its resources.
+time to release its resources.  
 The example causes Docker to wait the suggested 300 seconds after it sends
-`SIGTERM` to the container PID before it sends `SIGKILL` to any still active processes.
+`SIGTERM` to the container PID before it sends `SIGKILL` to any still active processes.  
+
      'docker stop -t 300 _container_name_`
 
 ### Installing the Debian or RPM package on Docker
