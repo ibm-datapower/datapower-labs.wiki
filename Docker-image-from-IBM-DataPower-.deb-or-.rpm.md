@@ -68,8 +68,8 @@ Use a Dockerfile to build a DataPower Gateway Docker image from the Debian or RP
     `docker build -t ibm-datapower-factory .`  
 An image is created that is listed when you enter the `docker images` command.  
 
-2. Create a Docker container with the name `datapower`, run with elevated privileges, map host port 9090 to Docker container port 9090, when you enter the `docker run` command.
-    `docker run -d --name datapower --privileged -p 9090:9090 ibm-datapower-factory`
+2. Create a Docker container with the name `datapower`, run with elevated privileges, map host port 9090 to Docker container port 9090, when you enter the `docker run` command.  
+    `docker run -d --name datapower --privileged -p 9090:9090 ibm-datapower-factory`  
 After approximately 5 minutes, DataPower GUI is available on port 9090 on the Docker host, and Telnet is available on port 2200 inside the container.  
 
 3. Prepare to initialize the DataPower® Gateway when you enter the Docker `docker exec` command.  
