@@ -1,6 +1,6 @@
 The `Dockerfile` can be used with DataPower Gateway `.deb` and `.rpm` files to create a Docker image.  
 
-Entries in the Dockerfile can set parameters in the `[datapower.conf](http://www.ibm.com/support/knowledgecenter/SS9H2Y_7.5.0/com.ibm.dp.doc/virtual_considerations.html)` to control configuration of the DataPower Gateway.  
+Entries in the Dockerfile can set parameters in the `datapower.conf` file to control configuration of the DataPower Gateway. More detailed information is available at the [IBM DataPower Gateway Knowledge Center](http://www.ibm.com/support/knowledgecenter/SS9H2Y_7.5.0/com.ibm.dp.doc/virtual_considerations.html).
 
 Note: You must ensure that the file names and information in the Dockerfile matches your environment.
 
